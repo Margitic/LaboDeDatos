@@ -17,7 +17,7 @@ Se cruzaron tres fuentes de datos abiertos de Argentina: el padrón de estableci
 - Se diseñó un modelo relacional en 3FN y se cargaron tablas limpias.
 - Se generaron 4 reportes con SQL (DuckDB) y gráficos con matplotlib.
 
-<img src="TP1/figuras/Graficos/Gráfico4.png" width="450" alt="Bibliotecas populares vs establecimientos educativos cada mil habitantes por departamento">
+<img src="TP1/figuras/Graficos/Gr%C3%A1fico4.png" width="450" alt="Bibliotecas populares vs establecimientos educativos cada mil habitantes por departamento">
 
 [Ver detalle del TP1 →](TP1/)
 

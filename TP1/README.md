@@ -31,8 +31,8 @@
 5. **Visualización** con matplotlib.
 
 <p>
-<img src="figuras/Graficos/Gráfico1.png" width="420" alt="Bibliotecas populares por provincia">
-<img src="figuras/Graficos/Gráfico3.png" width="420" alt="Distribución de establecimientos educativos por departamento según provincia">
+<img src="figuras/Graficos/Gr%C3%A1fico1.png" width="420" alt="Bibliotecas populares por provincia">
+<img src="figuras/Graficos/Gr%C3%A1fico3.png" width="420" alt="Distribución de establecimientos educativos por departamento según provincia">
 </p>
 
 ## Conclusión
@@ -53,7 +53,7 @@ TP1/
 │   ├── ConsultasSQL/         # Resultado de las 4 consultas (CSV)
 │   └── Anexo/
 ├── codigos/                  # Fragmentos separados: métricas GQM y gráficos
-└── figuras/                  # Gráficos y diagramas (DER, modelo relacional)
+└── figuras/                  # Gr%C3%A1ficos y diagramas (DER, modelo relacional)
 ```
 
 ## Cómo ejecutarlo
