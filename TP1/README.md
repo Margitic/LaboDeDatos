@@ -63,4 +63,4 @@ pip install pandas duckdb matplotlib numpy openpyxl
 python TP1/proyecto/TP.py
 ```
 
-El script lee los datos desde las carpetas que están junto a `TP.py`, así que no hace falta mover ningún archivo.
+El script lee los datos desde las carpetas que están junto a `TP.py`. Por su tamaño, el padrón de población del Censo 2022 no está incluido: `TablasOriginales/padron_poblacion.xlsx` es un archivo vacío que hay que reemplazar por el de la consigna para volver a correr la limpieza. Las tablas del modelo y los resultados de las consultas ya están en `TablasModelo/` y `ConsultasSQL/`, así que se pueden consultar sin ejecutar nada.
